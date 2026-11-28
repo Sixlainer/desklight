@@ -1,0 +1,39 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "ha_url": {
+      "type": "string",
+      "label": "Home Assistant address",
+      "description": "For example http://192.168.1.10:8123",
+      "default": "",
+      "max_length": 96
+    },
+    "ha_token": {
+      "type": "string",
+      "label": "Long-lived access token",
+      "description": "Home Assistant: your profile, Security, Long-lived access tokens",
+      "default": "",
+      "max_length": 255,
+      "sensitive": true
+    },
+    "entity": {
+      "type": "string",
+      "label": "Lights",
+      "description": "Entity ID of the light, for example light.desk_lamp. Several lights: separate them with commas",
+      "default": "",
+      "max_length": 255
+    },
+    "step": {
+      "type": "enum",
+      "label": "Wheel step",
+      "description": "How much one click of the wheel changes the brightness",
+      "default": "5",
+      "options": [
+        { "value": "2", "label": "2%" },
+        { "value": "5", "label": "5%" },
+        { "value": "10", "label": "10%" }
+      ]
+    }
+  }
+}

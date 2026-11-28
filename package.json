@@ -1,0 +1,21 @@
+{
+  "name": "desklight",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A dimmer for Home Assistant lights on the BUSY Bar",
+  "author": "Sixlainer",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc",
+    "build": "busy-cli build"
+  },
+  "engines": {
+    "node": ">=24 <26"
+  },
+  "devDependencies": {
+    "@busy-app/cli": "^0.6.0",
+    "typescript": "~6.0.3",
+    "vite": "8.1.4"
+  },
+  "license": "MIT"
+}
