@@ -6,8 +6,8 @@ The bulb on the display is the light itself: it glows in the light's colour, gro
 
 ## Controls
 
-- **Wheel** changes the brightness; in `WARM`, the colour temperature. Turned up while the light is off, it switches the light on.
-- **OK** (press the wheel) switches between `BRIGHT` and `WARM`, for lights that can change their colour temperature.
+- **Wheel** changes the brightness; in WARM mode, the colour temperature. Turned up while the light is off, it switches the light on.
+- **OK** (press the wheel) switches between BRIGHT and WARM, for lights that can change their colour temperature.
 - **Start/Pause** turns the light off and on. It comes back at the brightness it had.
 - **Back** leaves the app.
 
@@ -17,9 +17,9 @@ Whatever changes the light elsewhere shows up on the display within two seconds.
 
 You need Home Assistant on the same network as the BUSY Bar. Open the app's settings and enter:
 
-- **Home Assistant address**, for example `http://192.168.1.10:8123`.
+- **Home Assistant address**, for example http://192.168.1.10:8123.
 - **Long-lived access token**: in Home Assistant open your profile, then Security, and create one.
-- **Lights**: the entity ID of the light, for example `light.desk_lamp`. Several lights, separated by commas, move together.
+- **Lights**: the entity ID of the light, for example light.desk_lamp. Several lights, separated by commas, move together.
 - **Wheel step**: 2%, 5% or 10% per click.
 
 Until it is set up, or when Home Assistant does not answer, the display says what is missing; press **OK** there to try a demo. The app picks up new settings by itself within a few seconds.
